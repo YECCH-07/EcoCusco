@@ -1,0 +1,39 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Builds
+dist/
+build/
+.vite/
+.expo/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Backups de BD
+*.sql.bak
+backup_*.sql
+
+# Documentación y archivos de asistencia (no se publican en este repo)
+README.md
+**/README.md
+docs/
+prompts/
+CLAUDE.md
+.claude/
+
+# Archivos temporales
+mobile-spec.md
